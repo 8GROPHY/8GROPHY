@@ -36,7 +36,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 
 ## Toolkit
 
-### ⚙️ Backend development
+### Backend development
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -47,7 +47,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-### 🚀 DevSecOps & CI/CD
+### DevSecOps & CI/CD
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
@@ -56,7 +56,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 
-### ☁️ Containers & infrastructure
+### Containers & infrastructure
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
@@ -66,7 +66,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-### 🛡️ Application security
+### Application security
 
 ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
 ![OWASP ASVS](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white)
@@ -76,7 +76,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
 
-### 📦 Supply chain & container security
+### Supply chain & container security
 
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square)
 ![TruffleHog](https://img.shields.io/badge/TruffleHog-FF6F00?style=flat-square)
@@ -86,7 +86,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ![Cosign](https://img.shields.io/badge/Cosign-4B32C3?style=flat-square)
 ![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white)
 
-### 📊 Monitoring & observability
+### Monitoring & observability
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
@@ -94,7 +94,7 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
 ![Node Exporter](https://img.shields.io/badge/Node_Exporter-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
-### ✅ Testing & quality
+### Testing & quality
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Supertest](https://img.shields.io/badge/Supertest-000000?style=flat-square)
