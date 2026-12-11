@@ -4,9 +4,12 @@
 
 ### Backend engineering · DevSecOps · Cloud-native infrastructure
 
-**Building secure services and the systems that ship them.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+secure+backend+systems;Automating+cloud-native+delivery;Security+%C2%B7+Infrastructure+%C2%B7+Observability" alt="Building secure backend systems, automating cloud-native delivery, security, infrastructure, and observability" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-8GROPHY-181717?style=flat-square&logo=github)](https://github.com/8GROPHY)
+[![Followers](https://img.shields.io/github/followers/8GROPHY?style=flat-square&logo=github&label=Followers)](https://github.com/8GROPHY?tab=followers)
+[![Stars](https://img.shields.io/github/stars/8GROPHY?affiliations=OWNER&style=flat-square&logo=github&label=Profile%20stars)](https://github.com/8GROPHY?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=8GROPHY&style=flat-square&color=7AA2F7&label=Profile+views)
 
 </div>
 
@@ -19,6 +22,17 @@ I’m interested in the full lifecycle of reliable software: designing backend A
 ```text
 Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 ```
+
+## GitHub dashboard
+
+<div align="center">
+
+<a href="https://github.com/8GROPHY"><img height="165" src="https://github-readme-stats.vercel.app/api?username=8GROPHY&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub profile statistics" /></a>
+<a href="https://github.com/8GROPHY"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=8GROPHY&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" /></a>
+
+[![GitHub streak](https://streak-stats.demolab.com?user=8GROPHY&theme=tokyonight&hide_border=true)](https://github.com/8GROPHY)
+
+</div>
 
 ## Toolkit
 
