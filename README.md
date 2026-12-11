@@ -27,8 +27,8 @@ Design  →  Build  →  Test  →  Secure  →  Ship  →  Observe
 
 <div align="center">
 
-<a href="https://github.com/8GROPHY"><img height="165" src="https://github-readme-stats.vercel.app/api?username=8GROPHY&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub profile statistics" /></a>
-<a href="https://github.com/8GROPHY"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=8GROPHY&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" /></a>
+<a href="https://github.com/8GROPHY"><img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=8GROPHY&theme=tokyonight" alt="GitHub profile statistics" /></a>
+<a href="https://github.com/8GROPHY"><img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=8GROPHY&theme=tokyonight" alt="Most used languages across repositories" /></a>
 
 [![GitHub streak](https://streak-stats.demolab.com?user=8GROPHY&theme=tokyonight&hide_border=true)](https://github.com/8GROPHY)
 
